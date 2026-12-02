@@ -1,0 +1,17 @@
+# Local floor-plan -> 3D engine (CPU).
+#
+# torch/torchvision power the ResNet34-UNet segmentation model. The CPU wheels
+# from PyPI are used on every platform, so no CUDA toolkit is required.
+torch>=2.2
+torchvision>=0.17
+segmentation-models-pytorch>=0.3.3
+opencv-python-headless>=4.10
+numpy>=1.26
+pillow>=10
+safetensors>=0.4
+shapely>=2.0
+trimesh>=4.0
+# trimesh 5.x ships without a default triangulation backend.
+mapbox-earcut>=2.0
+# Optional offline OCR for room labels and printed dimensions (local ONNX models).
+rapidocr-onnxruntime>=1.3.24

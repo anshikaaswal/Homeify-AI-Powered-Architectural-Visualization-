@@ -1,0 +1,7 @@
+.react-router
+build
+node_modules
+.data
+.venv-3d
+floorplan3d/weights
+README.md

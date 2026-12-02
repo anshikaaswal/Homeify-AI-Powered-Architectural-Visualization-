@@ -1,0 +1,17 @@
+.DS_Store
+.env
+.env.local
+/.data/
+/node_modules/
+/.venv-3d/
+/floorplan3d/weights/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.log
+
+# React Router
+/.react-router/
+/build/

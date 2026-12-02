@@ -1,0 +1,48 @@
+{
+  "name": "romify",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "react-router build",
+    "dev": "react-router dev",
+    "start": "react-router-serve ./build/server/index.js",
+    "setup:3d": "node scripts/setup-floorplan3d.mjs",
+    "template:blueprint": "python scripts/make_blueprint_template.py",
+    "test:api": "node scripts/test-api.mjs",
+    "test:render": "node scripts/test-render-input.mjs",
+    "typecheck": "react-router typegen && tsc"
+  },
+  "dependencies": {
+    "@react-router/node": "^8",
+    "@react-router/serve": "^8",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "isbot": "^5.1.36",
+    "lucide-react": "^1.28.0",
+    "react": "^19.2.7",
+    "react-compare-slider": "^4.0.0",
+    "react-dom": "^19.2.7",
+    "react-router": "^8",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@react-router/dev": "^8",
+    "@tailwindcss/vite": "^4.2.2",
+    "@types/node": "^22",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@types/three": "^0.187.0",
+    "tailwindcss": "^4.2.2",
+    "typescript": "^5.9.3",
+    "vite": "^8.0.3"
+  },
+  "version": "1.0.0",
+  "description": "- 🚀 Server-side rendering\r - ⚡️ Hot Module Replacement (HMR)\r - 📦 Asset bundling and optimization\r - 🔄 Data loading and mutations\r - 🔒 TypeScript by default\r - 🎉 TailwindCSS for styling\r - 📖 [React Router docs](https://reactrouter.com/)",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
