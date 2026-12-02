@@ -148,22 +148,6 @@ unreliable rooms and invented scale.
 - `local`: only the local engine (requires an uploaded plan).
 - `meshy`: all generations use Meshy.
 
-### Meshy text-to-3D (optional)
 
-1. Create an API key at <https://www.meshy.ai/developers>.
-2. Set `MESHY_API_KEY` in `.env` (see `.env.example`).
-3. Restart the dev server.
 
-Meshy tasks consume credits, and some Meshy plans cannot create API tasks; the
-UI surfaces provider errors (invalid key, credits, rate limits, moderation)
-instead of returning a mock model. Text-only generation is disabled with a
-clear notice when no key is configured; image-to-3D still works locally.
-
-Generated GLB files and job metadata are cached in `.data/` on the app server
-so models remain available after provider download URLs expire. That directory
-is ignored by git and Docker. Project history is still stored in the browser's
-`localStorage` and stays device-specific.
-
----
-
-Built with ❤️ using React Router.
+Built with using React Router.
